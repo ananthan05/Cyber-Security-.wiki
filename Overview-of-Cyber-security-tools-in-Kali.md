@@ -41,6 +41,7 @@ it used to perform OS fingerprinting on the specified IP address.
 -O: This option instructs Nmap to perform OS detection on the target host, attempting to identify the operating system running on the target machine.
 
 --osscan-guess: This option tells Nmap to make an educated guess about the operating system if it cannot determine it with high confidence. It's an additional step to enhance OS detection.
+### 2.Netcat
 
 
 
