@@ -96,7 +96,47 @@ Service Enumeration
 
 Example:` nc -v target_host target_port`
 
-### 3.Spiderfoot
+### 3.Dmitry
+
+High-Level Summary
+> Dmitry is a tool that quickly gathers basic information about a website or domain, like who owns it, what servers it uses, and related details, helping security professionals in early stages of investigation.
+
+Recommendations
+
+> Information Gathering Tool through which we can get all basic required information of it
+
+Methodologies
+
+> In Kali Linux only it is pre defined tool which can be used for Information Gathering Scope of this Tool is to scan possible subdomains, email addresses, tcp port scan of a host, lookup on the IP address of a host.
+
+`dmitry -i google.com`
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/fb9ea835-3141-4aa5-800e-1232f2608ce2)
+
+When you run this command (dmitry -i google.com), Dmitry will perform various queries and lookups to collect information about the domain "google.com." The gathered information may include WHOIS data, DNS details, network-related information, and more.
+
+`dmitry -w google.com`
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/4d7448f4-52d5-4473-ac8e-6c838671de41)
+
+When you run this command (dmitry -w google.com), Dmitry will query the WHOIS database to obtain information about the registration details, such as the domain's owner, registration date, expiration date, and related information for "google.com".
+
+`dmitry -s google.com`
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/55df997c-b254-4d79-9714-658221dfc7d4)
+
+When you run this command (dmitry -s google.com), Dmitry will conduct a more extensive analysis, which may include additional domain-related details such as subdomains, network infrastructure, and other relevant information. This goes beyond the basic WHOIS lookup and provides a more in-depth view of the target domain
+
+`dmitry -e amrita.edu`
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/94724472-a09a-4473-8e00-75b08f9fdabd)
+
+Perform a search for possible email addresses
+
+Service Enumeration
+
+> By this we can get to know which all are live application running on the system
+ 
 
 
 
