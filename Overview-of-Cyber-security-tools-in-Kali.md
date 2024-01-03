@@ -2,7 +2,14 @@
 
 ## Information gathering tools in kali linux
 ### 1 . NMAP
-With Nmap, security professionals can find live hosts on a network and perform port scanning. This app is helpful for many reasons such as identifying open ports which are vulnerable to attack by hackers, or finding the operating system in use so that vulnerabilities may be exploited.
+High-Level Summary
+> With Nmap, security professionals can find live hosts on a network and perform port scanning. This app is helpful for many reasons such as identifying open ports which are vulnerable to attack by hackers, or finding the operating system in use so that vulnerabilities may be exploited.
+
+Recommendations
+> This Tool is majorly used in port scanning and security audititng
+
+Methodologies
+> Its free utility tool available in kali linux
 
 `nmap -sn 10.0.2.0/24`
 
@@ -41,9 +48,53 @@ it used to perform OS fingerprinting on the specified IP address.
 -O: This option instructs Nmap to perform OS detection on the target host, attempting to identify the operating system running on the target machine.
 
 --osscan-guess: This option tells Nmap to make an educated guess about the operating system if it cannot determine it with high confidence. It's an additional step to enhance OS detection.
+
+Service Enumeration
+> N/A
+
 ### 2.Netcat
 
+High-Level Summary
+> Netcat functions as a back-end tool that allows for port scanning and port listening. In addition, you can actually transfer files directly through Netcat or use it as a backdoor into other networked systems
 
+Recommendations
+> Get Permission:Always get permission before using Netcat on any system or network.
+
+> Use Encryption:Prefer secure protocols like SSH to keep communications encrypted.
+
+> Mind Firewalls:Respect firewall rules on both client and server sides to avoid security alerts.
+
+> Document Activities:Document why and how you're using Netcat, and be aware that activities may be logged.
+
+> Be Careful with Daemons:Avoid running Netcat as a daemon unless necessary, as it can pose security risks.
+
+> Secure File Transfers:Verify sources and destinations when using Netcat for file transfers.
+
+> Limit Listening:Limit Netcat listening to specific IPs or networks instead of all interfaces.
+
+> Keep Software Updated:Keep Netcat updated to fix bugs and address security issues.
+
+> Know Network Ownership:Understand who owns the network and ensure you have the right to test it.
+
+> Educate Team:Educate your team about Netcat's proper usage and potential risks.
+
+> Consider Alternatives:For specific tasks, consider using more secure alternatives like SSH.
+
+Methodologies
+> Netcat methodologies include port scanning, listening on ports, file transfer, chat, remote shell, banner grabbing, and custom scripting for targeted tests
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/57f7475a-a0a6-4e42-8851-e964d09079b2)
+
+using netcat tool i was able to listen to the port in the same pc using loopback address.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/1c9dfd96-fcd7-4207-b658-2c7b0f7e6405)
+
+Netcat command flags
+
+Service Enumeration 
+> Use Netcat to connect to specific ports on a target machine and gather information about the services running on those ports.
+
+Example:` nc -v target_host target_port`
 
 
 
