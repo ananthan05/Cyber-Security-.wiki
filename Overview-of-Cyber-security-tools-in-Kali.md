@@ -1,7 +1,7 @@
 # Types of tools in kali linux
 
 ## Information gathering tools in kali linux
-### 1 . NMAP
+### 1.NMAP
 High-Level Summary
 > With Nmap, security professionals can find live hosts on a network and perform port scanning. This app is helpful for many reasons such as identifying open ports which are vulnerable to attack by hackers, or finding the operating system in use so that vulnerabilities may be exploited.
 
