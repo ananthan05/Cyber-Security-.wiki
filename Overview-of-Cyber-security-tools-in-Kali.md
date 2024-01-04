@@ -164,7 +164,7 @@ ports and protocal and services of the url.
 
 ![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/78046ed1-9be3-4895-a4c2-c2a7507b1d17)
 
-the picture captured by tool
+the picture captured by screenshot tool
 
 Service Enumeration
 > N.A.
