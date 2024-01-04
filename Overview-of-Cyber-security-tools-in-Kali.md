@@ -213,3 +213,21 @@ Recommendations
 Methodologies
 
 > Nikto employs methodologies such as server identification, directory enumeration, SSL/TLS assessment, CGI vulnerability scanning, and authentication checks to comprehensively analyze web servers, detecting outdated software, known vulnerabilities, and potential security risks for effective security assessments.
+
+`nikto -h amrita.edu`
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/4e786393-5359-4040-bd0b-71962ec5dc18)
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/e906cfdf-e328-47fa-9a1a-6d7f9967361e)
+
+When you run the command nikto -h amrita.edu, Nikto performs a web server scan on the domain "amrita.edu," conducting various tests to identify potential vulnerabilities, outdated software, misconfigurations, and security risks associated with the web server hosted at that domain. The scan results provide valuable information to assess and improve the security posture of the web server.
+
+`nikto -h goole.com -p 80`
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/f06befeb-d640-40be-a138-c0291f60f3b8)
+
+command nikto -h google.com -p 80 instructs Nikto to perform a web server scan on "google.com" specifically targeting port 80. Nikto will analyze the web server on port 80 for potential vulnerabilities, misconfigurations, and security risks, providing a detailed report of its findings.
+
+Service Enumeration
+> Nikto performs service enumeration by scanning web servers to identify open ports, extract banners for service identification, and assess configurations, aiding in the discovery of potential vulnerabilities and security risks.
+
+
