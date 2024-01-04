@@ -137,11 +137,40 @@ Service Enumeration
 
 > By this we can get to know which all are live application running on the system
 
-###  II. Vulnerability Analysis Tools in kali linux
+## II. Vulnerability Analysis Tools in kali linux
  
+### 1.Legion (Root)
 
+High-Level Summary
+> Legion tool is a super-extensible and semi-automated network penetration testing framework.GUI with panels and a long list of options that allow pentesters to quickly find and exploit attack vectors on hosts. It has the feature of real-time auto-saving of project results and tasks. Legion also provides services like Automatic recon and scanning with NMAP, whataweb, sslyzer, Vulners, webslayer, SMBenum, dirbuster, nikto, Hydra, and almost 100 auto-scheduled scripts are added to it. Modular functionality of Legion Tool allows users to easily customize Legion.
 
+Recommendations
+> Automatic detection of CVEs (Common Vulnerabilities and Exposures and CPEs (Common Platform Enumeration).
 
+Methodologies
+> Its free utility tool available in kali linux which is GUI Based and also we can customize it.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/22f8ff51-b517-465f-8685-b2dc6e90cd7c)
+
+we can use the ip address or url check the Vulnerability Analysis
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/68705224-8291-4150-b695-0929ec113f8b)
+
+Several tools will be used for information gathering and find out the cVe(Common Vulnerability and exposure of the url or ip address)
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/3404c686-3318-42a0-96d1-e5337a8b725d)
+ 
+ports and protocal and services of the url.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/78046ed1-9be3-4895-a4c2-c2a7507b1d17)
+
+the picture captured by tool
+
+Service Enumeration
+> N.A.
+
+Penetration
+> We can get the information of open ports of host and many more options like auto detecting CVE
 
 
 
