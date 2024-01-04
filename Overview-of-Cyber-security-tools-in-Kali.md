@@ -230,4 +230,8 @@ command nikto -h google.com -p 80 instructs Nikto to perform a web server scan o
 Service Enumeration
 > Nikto performs service enumeration by scanning web servers to identify open ports, extract banners for service identification, and assess configurations, aiding in the discovery of potential vulnerabilities and security risks.
 
+## III Web Application Analysis Tools in kali linux
+
+### 1.
+
 
