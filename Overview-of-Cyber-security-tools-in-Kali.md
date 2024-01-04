@@ -172,6 +172,32 @@ Service Enumeration
 Penetration
 > We can get the information of open ports of host and many more options like auto detecting CVE
 
+### 2.Lynis 
 
+High-Level Summary
 
+> Lynis is a security auditing tool for Linux systems, including Kali Linux, that scans for vulnerabilities, provides compliance checks, and offers recommendations for system hardening through detailed reports.
 
+Recommendations
+> Regularly run Lynis, address identified vulnerabilities and implement recommended hardening measures to ensure ongoing security compliance on your Linux system.
+
+Methodologies
+
+> Lynis utilizes a combination of methodologies for security auditing, including vulnerability scanning, compliance checks based on industry standards, and the evaluation of system configurations to provide actionable recommendations for system hardening.
+
+`lynis audit system -Q`
+
+The lynis audit system -Q command is used to perform a quick system audit with Lynis, focusing on essential checks. The -Q option stands for "Quick Audit," and it is designed to provide a faster overview of the system's security status with less detailed output compared to a full audit.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/ab2f25a9-6dce-4473-aaf8-6540ec8f95ef)
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/349848c4-ddee-44ac-9676-9e19cb30ffe2)
+
+we will get know about the program version and many other things.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/86d55d17-719e-473e-920b-1e0304270b88)
+
+ lynis audit system -Q command swiftly assesses and reports on a Linux system's security status, covering aspects such as vulnerability scanning, file permissions, user authentication, malware and rootkits, software package vulnerabilities, logging configurations, network and firewall settings, kernel parameters, running processes and services, security frameworks, service banners, and file integrity, offering concise insights for rapid security checks.
+
+Service Enumeration
+
+> Lynis reveals running services, inspects service banners for version details, checks configurations, and offers recommendations for hardening, providing essential service enumeration insights for penetration testing reports.
