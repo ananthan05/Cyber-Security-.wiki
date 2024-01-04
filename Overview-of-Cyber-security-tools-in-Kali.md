@@ -201,3 +201,15 @@ we will get know about the program version and many other things.
 Service Enumeration
 
 > Lynis reveals running services, inspects service banners for version details, checks configurations, and offers recommendations for hardening, providing essential service enumeration insights for penetration testing reports.
+
+### 3.Nikto
+High-Level Summary
+
+> Nikto is an open-source web server scanner which performs comprehensive tests against web servers for multiple items. You can use Nikto with any web servers like Apache, Nginx, IHS, OHS, Litespeed, and so on. Nikto can check for server configuration items such as the presence of multiple index files, HTTP server options, and will attempt to identify installed web servers and software. Items and plugins scanned by Nikto are frequently updated and can be automatically updated.
+
+Recommendations
+> This Tool is majorly used in port scanning and security audititng
+
+Methodologies
+
+> Nikto employs methodologies such as server identification, directory enumeration, SSL/TLS assessment, CGI vulnerability scanning, and authentication checks to comprehensively analyze web servers, detecting outdated software, known vulnerabilities, and potential security risks for effective security assessments.
