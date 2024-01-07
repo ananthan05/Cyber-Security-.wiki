@@ -291,3 +291,7 @@ Penetration
 
 > WhatWeb is responsible for grabbing particular information from the target website. Whatweb works as an information-gathering tool and can identify all the email addresses, SQL errors, technology used in the website.
 
+##  IV Database assessment Tools in kali linux
+
+### 1.Sql Map
+
