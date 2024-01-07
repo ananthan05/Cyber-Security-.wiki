@@ -1,6 +1,6 @@
 ## Splunk Architecture Overview
 
-### 1. Installation and Setup
+###  Installation and Setup
 
 - **Understand the Architecture of Splunk and Installation Process:**
   - Familiarize yourself with Splunk's architecture and follow the installation process.
@@ -30,3 +30,48 @@
 
 - **Deployment Options:**
   - Splunk offers versatile deployment options, supporting on-premises, cloud-based, or hybrid setups. Splunk Enterprise can be deployed as a single instance or as part of a distributed environment with multiple indexers, search heads, and forwarders.
+
+#### Installing Splunk Forwarder in Kali
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/1527a8f1-8567-4f12-85af-fbde31c22aae)
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/db0f03bf-3b88-44e1-9930-8cf19a3bd296)
+
+
+
+# Splunk Forwarding Configuration
+
+## 1. Setup and Configuration
+
+### Obtain Splunk Enterprise IP and Port
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/050184b9-d6f9-4276-afc2-8ba7d6879bfe)
+
+
+### Manage Apps in Splunk Enterprise
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/b13690cd-4f9c-4cea-860a-790e88e4e0b2)
+
+### Configure Splunk Forwarder
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/6f0d0f2c-2d35-4a9d-bbd9-05b686734a56)
+
+Changed the network so i need to change the ip also
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/d1ec80d3-4ec9-4d29-9e8f-d95dc5616889)
+
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/de2b56cf-36cc-43ee-877b-8e59c40a732d)
+
+
+### Send Logs to Splunk Enterprise
+
+already i have sent the logs so it is showing like this
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/9a7bf304-86c5-4f10-b358-5ce00b7eee9d)
+
+### port forwarding  to Splunk Enterprise from linux is succesful
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/0cce9965-61f6-4dd9-8549-78e2b4cedae3)
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/bbdc33f3-84ea-453d-a026-239c5b255cb4)
+
+
+
+
+
+
