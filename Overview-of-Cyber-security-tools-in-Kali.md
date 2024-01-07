@@ -232,6 +232,62 @@ Service Enumeration
 
 ## III Web Application Analysis Tools in kali linux
 
-### 1.
+### 1.Burp suite
 
+High-Level Summary 
+> Burp Suite is a web application security testing tool that acts as a proxy, offers automated scanning for vulnerabilities, and provides various tools for manual testing and analysis, making it a comprehensive solution for identifying and addressing security issues in web applications.
+
+Recommendations
+> Regularly update and master the basics of Burp Suite, use extensions wisely, understand your application, blend automation with manual testing, focus on critical areas, review results thoroughly, test ethically, stay informed, and engage with the community for effective web application security testing.
+
+Methodologies
+> Proxy: Burp Suite acts as a proxy server between the user's browser and the target web application. It allows the user to intercept and modify the communication between the two, enabling the analysis and manipulation of HTTP requests and responses.
+Intruder: Burp Intruder is a powerful tool for performing automated attacks against web applications. It can be used to test the susceptibility of an application to different types of attacks, such as brute force and parameter tampering.
+Using the proxy option with intercept turned on, we can intercept the http get request from the user and modify the request according to our need.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/f7fc0979-b83d-4c45-88dc-c607c9d460e1)
+
+Service Enumeration
+> 
+N.A.
+
+### 2. WPScan-(WordPress Scan)
+
+High-Level Summary
+> WordPress is known to have many flaws and vulnerabilities. WPScan will scan the WordPress website for its version, plugins, users and also has an in-built password cracker
+
+Recommendations
+> This is used specifically for Websites hosted on WordPress.
+
+Methodologies
+> Checking the version of WordPress used and associated vulnerabilities for that version.Checks for database dumps that may be openly accessible.
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/c9d231f7-4091-4d61-8639-4326602a485a)
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/2df53421-4fea-4dc9-8d7d-293ba0144a55)
+
+Service Enumeration
+> N.A.
+
+### 3. WhatWeb
+
+High-Level Summary
+
+> WhatWeb identifies websites. It recognises web technologies including content management systems (CMS), blogging platforms, statistic/analytics packages, JavaScript libraries, web servers, and embedded devices.
+
+Recommendations
+
+> It scans website with aggression level set to 1 -v is for more readablility
+
+Methodologies
+
+> This tool can identify and recognize all the web technologies available on the target website. This tool can identify technologies used by websites such as blogging, content management system, all JavaScript libraries.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/577dcfcc-9734-48fa-a799-bfc498482626)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> WhatWeb is responsible for grabbing particular information from the target website. Whatweb works as an information-gathering tool and can identify all the email addresses, SQL errors, technology used in the website.
 
