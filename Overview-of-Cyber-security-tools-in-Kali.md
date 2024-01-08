@@ -50,7 +50,8 @@ it used to perform OS fingerprinting on the specified IP address.
 --osscan-guess: This option tells Nmap to make an educated guess about the operating system if it cannot determine it with high confidence. It's an additional step to enhance OS detection.
 
 Service Enumeration
-> N/A
+
+> Possible
 
 ### 2.Netcat
 
