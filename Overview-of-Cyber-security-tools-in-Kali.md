@@ -386,3 +386,361 @@ Service Enumeration
 Penetration
 
 > N.A
+
+## VI.Wireless attacks Tools in kali linux
+### 1. Wifite
+High-Level Summary
+
+> Wifite is a tool to audit WEP or WPA encrypted wireless networks. It uses aircrack-ng, pyrit, reaver, tshark tools to perform the audit.
+
+Recommendations
+
+> This collection of a different combination of characters is called a wordlist. And in order to crack a password or a hash, we need to have a good wordlist which could break the password. So to do so we have a tool in Kali Linux called crunch.
+
+Methodologies
+
+> When cracking the passwords for multiple networks it sorts them based on their signal strength. Packed with a lot of customizing options to improve the effectiveness of the attack. Changes mac address while attacking to make the
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/0bddbe1e-83c3-4a88-b1b0-cf93fb192f56)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> N.A
+
+### 2. Revear
+High-Level Summary
+
+> Reaver is a package that is a handy and effective tool to implement a brute force attack against Wifi Protected Setup (WPS) registrar PINs to recover WPA/WPA2 passphrases. It is depicted to be a robust and practical attack against WPS, and it has been tested against a wide variety of access points and WPS implementations. In today’s time hacking WPA/WPA2 is exceptionally a tedious job.
+
+Recommendations
+
+> Normal Dictionary attack could take days, and still will not succeed. On average Reaver will take 4-10 hours to recover the target AP’s plain text WPA/WPA2 passphrase, depending on the AP. Generally, it takes around half of this time to guess the correct WPS pin and recover the passphrase.
+
+Methodologies
+
+> First we can scan the available networks with airodump-ng and selected one network and we will take the bssid of that network and we will give the input to the reaver and try to brutteforce the password.
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/7a30a7b8-4060-44c4-99af-3b01d3ce46bf)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> N.A
+
+### 3. Bully
+High-Level Summary
+
+> Bully is a new implementation of the WPS brute force attack, written in C. It is conceptually identical to other programs, in that it exploits the (now well known) design flaw in the WPS specification. It has several advantages over the original reaver code. These include fewer dependencies, improved memory and cpu performance, correct handling of endianness, and a more robust set of options.
+
+Reccomendations
+
+> nil
+
+Methodologies
+
+> Bully can be used by security professionals and network administrators to assess the security of wireless networks. Specifically, Bully is designed to exploit vulnerabilities in the WPS (Wi-Fi Protected Setup) feature commonly found in routers. WPS is intended to simplify the process of connecting devices to a Wi-Fi network, but some implementations have been found to have security flaws that can be exploited.
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/0908c4f1-d2b3-4de5-8064-ae21626d17ef)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> N.A
+
+## VII.Reverse Engineering Tools in kali linux
+### 1. Nasm
+High-Level Summary
+
+> NASM stands for Netwide Assembler. It's a popular assembler for the x86 architecture used in many Unix-like operating systems, including Linux.
+
+Recommendations
+
+> This tool Nasm very useful when we have understand the machine level language and what it does.
+
+Methodologies
+
+> NASM take assembly language code, which is a low-level programming language that closely maps to machine code, and convert it into machine code or object code that a computer's processor can understand and execute.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/5fe52b6b-78fd-4af9-baa9-463b2d5a02a1)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> N.A
+
+### 2. Radare2
+High-Level Summary
+
+> Radare2 is an open-source framework for reverse engineering and binary analysis. It provides a comprehensive set of tools for examining, analyzing, and understanding binary files.
+
+Recommendations
+
+> Radare2 is used by a diverse group of individuals, including security professionals, researchers, and hobbyists. It is particularly useful for reverse engineers, who rely on tools like r2 to understand and analyze code at a low level. This article will introduce you to radare2 and explore its key features and benefits.
+
+Methodologies
+
+> Disassembling and analyzing code, Debugging with Radare2 is also possible
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/1fce5c84-af17-428f-b0e5-2a3d1032ff15)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> N.A
+
+## VIII.Exploitation tools in kali linux
+
+### 1. Metasploit
+High-Level Summary
+
+> Metasploit is an open-source platform that supports vulnerability research, exploit development, and the creation of custom security tools.It contains many exploits and we can get exploit to many well known vulnerabilities. And it also supports some scanners to.
+
+Recommendations
+
+> None
+
+Methodologies
+
+> Metasploit is a powerful and widely used penetration testing framework that assists security professionals in identifying and exploiting vulnerabilities in computer systems. It provides a set of tools, resources, and exploits to test the security of a network or system
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/298fd5eb-7eb1-4b26-8dda-8b19022dfffa)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> The penetration testing use of Metasploit revolves around simulating real-world cyber attacks in a controlled environment to identify and address vulnerabilities in computer systems, networks, and applications.
+
+### 2. Searchsploit
+High-Level Summary
+
+> SearchSploit is a command-line search tool for Exploit-DB that allows you to take a copy of the Exploit Database with you.
+
+Recommendations
+
+> SearchSploit is very useful for security assessments when you don’t have Internet access because it gives you the power to perform detailed offline searches for exploits in the saved Exploit-DB.
+
+Methodologies
+
+> suppose we are taking the vulnerable machine here i.e 192.168.219.129 we get some info about the services that are running on the port here take port 21 so the service running on the port 21 is vsftpd 2.3.4 if try check for the possible exploit in searchsploit we can get the result.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/c80582bb-241e-467c-98f3-676bc8d07bb0)
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/ab7dc7dd-68b5-45dc-8888-9ffddaa7b895)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> N.A
+
+## IX.Sniffing and Spoofing Tools in kali linux
+
+### 1. Wireshark
+High-Level Summary
+
+> Wireshark is a free and open-source packet analyzer tool used for network troubleshooting, analysis, and communication protocol development and education.
+
+Recommendations
+
+> It captures network traffic from ethernet, Bluetooth, wireless (IEEE.802.11), and frame relay connections, among others, and stores that data for offline analysis.
+
+Methodologies
+
+> This image shows the main page of the wireshark it contains many options for capturing the traffic the we select interface eg eth0 for etherenet we can see that some traffic going through eth0 we can select the interface and start the capture
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/9a8f8465-3db1-4f35-87bb-33b0452b92e0)
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/927364bd-49f5-47b1-85ba-4c50c5334318)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> We can filter as per our requirement which we need.
+
+### 2. TcpDump
+High-Level Summary
+
+> This program allows you to dump the traffic on a network. tcpdump is able to examine IPv4, ICMPv4, IPv6, ICMPv6, UDP, TCP, SNMP, AFS BGP, RIP, PIM, DVMRP, IGMP, SMB, OSPF, NFS and many other packet types.
+
+Recommendations
+
+> It can be used to print out the headers of packets on a network interface, filter packets that match a certain expression. You can use this tool to track down network problems, to detect attacks or to monitor network activities.
+
+Methodologies
+
+> we use tcpdump command to run tcpdump -i to specify interface here we are using eth0 interface that is ethernet -v increase the verbosity are make the output more readable.
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/3c8df997-97d1-4694-89d2-cb6d2b142125)
+
+Service Enumeration
+
+N.A.
+
+Penetration
+
+N.A.
+
+### 3. Macchanger
+
+High-Level Summary
+
+> GNU MAC Changer is an utility that makes the maniputation of MAC addresses of network interfaces easier. MAC addresses are unique identifiers on networks, they only need to be unique, they can be changed on most network hardware.
+
+Recommendations
+
+> Kali linux comes pre installed with a tool called macchanger which allows us to change mac address on a temporary basis.
+
+Methodologies
+
+> If you have prior experience with Kali Linux then you would understand that eth0 is the name of the system’s networking interface card or NIC.Always remember to specify the name of the interface whenever working with macchanger. Let us now change into a particular mac address,If you observe the help option then you can see that in order to that we need to use the -m argument.Use the help option well if you want to get proficient in using professional tools.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/e4fa672b-3aad-455d-b4ee-a5493b4ff0cb)
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/74984b75-a631-4db6-afa4-7fc52702cc94)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> Sometimes to manipulate the mac address we have to change the device Mac Address
+
+##X.Post Exploitation Tool in kali linux
+### 1. Weevely
+High-Level Summary
+
+> Weevely is a stealth PHP web shell that simulate telnet-like connection. It is an essential tool for web application post exploitation, and can be used as stealth backdoor or as a web shell to manage legit web accounts, even free hosted ones.
+
+Recommendations
+
+> At the same time it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities.
+
+Methodologies
+
+> suppose when generated and ran the payload in the target machine we got the reverse shell using netcat
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/7e8fbf9a-c48e-4262-8167-3171d1836e1e)
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/c7a982f6-5107-4a7d-a520-590f18f331cb)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> N.A
+
+### 2. Mimikatz
+High-Level Summary
+
+> Mimikatz is also capable of assisting in lateral movements and privilege escalations. Attacks like Pass-the-Hash, Pass-the-Ticket, Over-Pass-the-Hash, Kerberoasting etc. can also be achieved with Mimikatz.
+
+Recommendations
+
+> Mimikatz abuses and exploits the Single Sign-On functionality of Windows Authentication that allows the user to authenticate himself only once in order to use various Windows services.
+
+Methodologies
+
+> After a user logs into Windows, a set of credentials is generated and stored in the Local Security Authority Subsystem Service (LSASS) in the memory. As the LSASS is loaded in memory, when invoked mimikatz loads its dynamic link library (dll) into the library from where it can extract the credential hashes and dumps them onto the attacking system, and might even give us cleartext passwords.
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/8ab8adca-f036-4746-88d8-f683e6284478)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> N.A
+
+## XI.Social Engineering Tools in kali linux
+
+### 1. SET(Social Engineering Tool kit)
+High-Level Summary
+
+> The Social-Engineer Toolkit (SET) is an open-source Python-driven tool aimed at penetration testing around Social-Engineering.It can be used to perform various social engineering attacks like email phisphing, site phisphing etc.
+
+Recommendations
+
+> The Spear-phishing module allows you to specially craft email messages and send them to your targeted victims with attached FileFormatmalicious payloads. For example, sending malicious PDF document which if the victim opens, it will compromise the system.
+
+Methodologies
+
+> The web attack module is a unique way of utilizing multiple web-based attacks in order to compromise the intended victim. This module is used by performing phishing attacks against the victim if they click the link. There is a wide variety of attacks that can occur once they click a link.
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/db36273b-de58-4874-8086-b5ec9b1e248e)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> N.A
+
+## XII.Forensic Tools in kali linux
+
+### 1. BinWalk
+High-Level Summary
+
+> Binwalk is a great tool when we have a binary image and have to extract embedded files and executable codes out of them.
+
+Recommendations
+
+> It is even used to identify the files and codes which are embedded inside the firmware images. Binwalk is compatible with magic signatures for UNIX file utility as it uses libmagic library.
+
+Methodologies
+
+> binwalk supports a variety of command-line options that allow you to customize the analysis and extraction process, such as the signature database to use, the output format, or the extraction options. You can use these options to fine-tune the analysis and extraction to suit your needs.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/31313b05-75a1-4751-8ca9-0dbe2b46438c)
+Service Enumeration
+
+N.A.
+
+Penetration
+
+N.A
+
+### 2. Autopsy
+High-Level Summary
+
+> Autopsy is a digital forensics tool that is used to gather the information form forensics. Or in other words, this tool is used to investigate files or logs to learn about what exactly was done with the system.
+
+Recommendations
+
+> It could even be used as a recovery software to recover files from a memory card or a pen drive.
+
+Methodologies
+
+> Autopsy comes pre-installed in Kali Linux Just type “autopsy” in the terminal.
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/f965ccc2-c7d8-4bb0-8fb8-5860ea024632)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> N.A
+
+
+***
+
+
+
