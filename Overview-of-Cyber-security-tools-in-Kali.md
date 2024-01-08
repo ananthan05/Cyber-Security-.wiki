@@ -296,3 +296,93 @@ Penetration
 
 ### 1.Sql Map
 
+High-Level Summary
+
+> Sqlmap is a python based tool; therefore it should operate on any system that supports Python. The purpose of sqlmap is to find and take benefit of SQL injection vulnerabilities in web applications.
+
+Recommendations
+
+> It includes a robust detection engine, numerous specialist features for the ultimate penetration tester, and a wide range of switches that span database fingerprinting, data retrieval from databases, access to the underlying file system, and executing commands on the operating system via out-of-band connections.
+
+Methodologies
+
+> When it detects one or more SQL injections on the target host, the user can choose from a number of options, including performing an extensive back-end database management system fingerprint, retrieving DBMS session user and database, enumerating users, password hashes, privileges, databases, dumping entire or user-specific DBMS table/columns, running his own SQL statement, reading particular files on the file system and more.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/49350751-179d-4f7c-9527-d8d3af8a870c)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> By giving DBMS credentials, IP address, port, and a database name, it is possible to connect to the database directly without using SQL injection.
+
+##  V.Password Attack Tools in kali linux
+
+### 1. Medussa
+
+High-Level Summary
+> Medusa is a modular, speedy, and parallel, login brute-forcer. It is a very powerful and lightweight tool. Medusa tool is used to brute-force credentials in as many protocols as possible which eventually lead to remote code execution. It currently has over 21 modules, some of which are: PcAnywhere, POP3, CVS, FTP etc.
+
+Recommendations
+
+> N.A.
+
+Methodologies
+
+> It works on bruteforce method
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/d8272961-4435-4ebc-b1b3-25df9daf849f)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> It uses the wordlist which is available on kali linux and apply brute force method
+
+### 2. Crunch
+High-Level Summary
+
+> In order to hack a password, we have to try a lot of passwords to get the right one. When an attacker uses thousands or millions of words or character combinations to crack a password there is no surety that any one of those millions of combinations will work or not
+
+Recommendations
+
+> This collection of a different combination of characters is called a wordlist. And in order to crack a password or a hash, we need to have a good wordlist which could break the password. So to do so we have a tool in Kali Linux called crunch.
+
+Methodologies
+
+> crunch is a wordlist generating tool that comes pre-installed with Kali Linux. It is used to generate custom keywords based on wordlists. It generates a wordlist with permutation and combination. We could use some specific patterns and symbols to generate a wordlist.
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/46f0be6f-3edf-4b1c-8811-342f736ca3f7)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> It uses the wordlist which is available on kali linux and apply brute force method
+
+### 3. Hash Finder
+High-Level Summary
+
+> As the name is it used to identify the type of hashes that is given as input further based on the hash information we can crack hash using any other tools.
+
+Recommendations
+
+> This collection of a different combination of characters is called a wordlist. And in order to crack a password or a hash, we need to have a good wordlist which could break the password. So to do so we have a tool in Kali Linux called crunch.
+
+Methodologies
+
+> It simply suggests type of hash whether its of MD5 or hash
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/4f661992-b4c1-4e20-b770-7b103c505a90)
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> N.A
