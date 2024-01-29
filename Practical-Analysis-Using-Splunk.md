@@ -17,6 +17,9 @@ and the domain that we need spoof and add the ip of the attcker system
 
 ![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/822f819e-0458-4f3a-ae06-a23dc57db176)
 
+after confguring both this file we need start our own apache server before that go to  `cd /var/www/html` and modify index.html.
+
+
 
 
 
