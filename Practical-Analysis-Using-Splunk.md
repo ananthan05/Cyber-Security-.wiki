@@ -21,6 +21,10 @@ after confguring both this file we need start our own apache server before that 
 
 ![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/b3a748db-f878-4890-969a-585c485a6ecc)
 
+and then start apache server `service apache2 start`
+
+ 
+
 
 
 
