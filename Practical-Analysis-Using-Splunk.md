@@ -33,8 +33,17 @@ after that we need scan for the network which means the connected device ans wil
 
 ![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/2446906a-ba80-4367-8416-5bd2c5f0243b)
 
+then we need go to the host list and we need all the hosts in target 1 or target2.
 
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/ce5bcdda-7abd-4a3a-9bc8-1ffa82cb89ec)
 
+and go to plugins and select mange plugins the click on dns spoffing and it will show activating it.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/267d6827-0eda-4081-aa34-0f43e41c5558)
+
+then select arp spoffing and  click ok.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/79b15e88-bc0f-426b-80cc-77b3374e8259)
 
 
 
