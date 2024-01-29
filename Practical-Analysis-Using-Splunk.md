@@ -26,6 +26,9 @@ and then start apache server `service apache2 start`.And no go to `ettercap -G`.
 ![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/983d7851-a5f6-468c-92fd-3cd69e0aa2da)
 
 after starting after few seconds we need to press the stop on the bottom left side.
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/2493767e-066c-4d60-a429-90b944bde8a7)
+
  
 
 
