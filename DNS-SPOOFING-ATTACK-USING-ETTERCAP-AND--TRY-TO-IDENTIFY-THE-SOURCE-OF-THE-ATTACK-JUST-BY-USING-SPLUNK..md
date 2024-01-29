@@ -45,7 +45,15 @@ then select arp spoffing and  click ok.
 
 ![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/79b15e88-bc0f-426b-80cc-77b3374e8259)
 
+and go to victims machine  and check if the attack is sucessfull.
 
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/74c36154-7a6d-403d-bd65-e587dec87e86)
+
+IDENTIFY THE SOURCE OF THE ATTACK JUST BY USING SPLUNK LOGS
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/8205f5e5-a766-4df3-9c25-bdb394ac57b8)
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/e6778b1a-c93c-4bd4-b4b2-750fa9fabe27)
 
 
 
