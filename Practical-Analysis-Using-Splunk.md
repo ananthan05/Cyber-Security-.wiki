@@ -12,5 +12,11 @@ we have remove the hashes from linux category
 
 ![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/59ce5dc3-be35-476d-a482-9b106b37b3d2)
 
+then go to `mousepad /etc/ettercap/etter.dns`
+and the domain that we need spoof and add the ip of the attcker system
+
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/822f819e-0458-4f3a-ae06-a23dc57db176)
+
+
 
 
