@@ -1,5 +1,4 @@
 ### Lan Based Insider Attack 
-### DNS SPOOFING ATTACK USING ETTERCAP AND  TRY TO IDENTIFY THE SOURCE OF THE ATTACK JUST BY USING SPLUNK.
 ### Performing the attack
 
 First we need go to 
