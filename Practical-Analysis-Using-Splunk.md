@@ -29,10 +29,10 @@ after starting after few seconds we need to press the stop on the bottom left si
 
 ![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/2493767e-066c-4d60-a429-90b944bde8a7)
 
- 
+after that we need scan for the network which means the connected device ans will display some host lists.
 
+![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/2446906a-ba80-4367-8416-5bd2c5f0243b)
 
- 
 
 
 
